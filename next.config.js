@@ -11,4 +11,4 @@ module.exports = {
     PRODUCTION_API_URL: process.env.PRODUCTION_API_URL,
     DEVELOPMENT_API_URL: process.env.DEVELOPMENT_API_URL,
   },
-}
+};
